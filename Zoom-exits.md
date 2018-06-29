@@ -1,5 +1,3 @@
-# Zoom exits
-
 ## ZoomOut
 ## ZoomOutDown
 ## ZoomOutLeft
