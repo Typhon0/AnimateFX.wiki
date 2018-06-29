@@ -29,3 +29,26 @@
 | [`FadeOut`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeout)               | [`FadeOutDown`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutdown)   | [`FadeOutDownBig`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutdownbig)   | [`FadeOutLeft`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutleft) |
 | [`FadeOutLeftBig`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutleftbig) | [`FadeOutRight`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutright) | [`FadeOutRightBig`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutrightbig) | [`FadeOutUp`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutup)     |
 | [`FadeOutUpBig`](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits#fadeoutupbig)     |                                                                                       |                                                                                             |                                                                                     |
+
+
+| Flippers  |                                                                         |                                                                         |                                                                           |
+|---------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| [`Flip`](https://github.com/Typhon0/AnimateFX/wiki/Flippers#flip)         | [`FlipInX`](https://github.com/Typhon0/AnimateFX/wiki/Flippers#flipinx) | [`FlipInY`](https://github.com/Typhon0/AnimateFX/wiki/Flippers#flipiny) | [`FlipOutX`](https://github.com/Typhon0/AnimateFX/wiki/Flippers#flipoutx) |
+| [`FlipOutY`](https://github.com/Typhon0/AnimateFX/wiki/Flippers#flipouty) |                                                                         |
+
+
+| LightSpeed  |                                                                                      |
+|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| [`LightSpeedIn`](https://github.com/Typhon0/AnimateFX/wiki/LightSpeed#lightspeedin) | [`LightSpeedOut`](https://github.com/Typhon0/AnimateFX/wiki/LightSpeed#lightspeedout)|
+
+
+| Rotating entrances |  |  |  |
+|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
+| [`RotateIn`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-entrances#rotatein) | [`RotateInDownLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-entrances#rotateindownleft) | [`RotateInDownRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-entrances#rotateindownright) | [`RotateInUpLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-entrances#rotateinupueft) |
+| [`RotateInUpRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-entrances#rotateinupright) |  |  |  |
+
+
+| Rotating exits |  |  |  |
+|-------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| [`RotateOut`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateout) | [`RotateOutDownLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutDownLeft) | [`RotateOutDownRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutdownright) | [`RotateOutDownUpLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupleft) |
+| [`RotateOutUpRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupright) |  |  |  |
