@@ -1,16 +1,16 @@
-# Animations
+# [Animations](https://github.com/Typhon0/AnimateFX/wiki/Animation)
 
-* Attention seekers
-* Bouncing entrances
-* Bouncing exits
-* Fading entrances
-* Fading exits
-* Flippers
-* LightSpeed
-* Rotating entrances
-* Rotating exits
-* Sliding entrances
-* Sliding exits
-* Zoom entrances
-* Zoom exits
-* Specials
+* [Attention seekers](https://github.com/Typhon0/AnimateFX/wiki/Attention-Seekers)
+* [Bouncing entrances](https://github.com/Typhon0/AnimateFX/wiki/Bouncing-entrances)
+* [Bouncing exits](https://github.com/Typhon0/AnimateFX/wiki/Bouncing-exits)
+* [Fading entrances](https://github.com/Typhon0/AnimateFX/wiki/Fading-entrances)
+* [Fading exits](https://github.com/Typhon0/AnimateFX/wiki/Fading-exits)
+* [Flippers](https://github.com/Typhon0/AnimateFX/wiki/Flippers)
+* [LightSpeed](https://github.com/Typhon0/AnimateFX/wiki/LightSpeed)
+* [Rotating entrances](https://github.com/Typhon0/AnimateFX/wiki/Rotating-entrances)
+* [Rotating exits](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits)
+* [Sliding entrances](https://github.com/Typhon0/AnimateFX/wiki/Sliding-entrances)
+* [Sliding exits](https://github.com/Typhon0/AnimateFX/wiki/Sliding-exits)
+* [Zoom entrances](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances)
+* [Zoom exits](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits)
+* [Specials](https://github.com/Typhon0/AnimateFX/wiki/Specials)
