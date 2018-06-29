@@ -50,5 +50,5 @@
 
 | Rotating exits |  |  |  |
 |-------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| [`RotateOut`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateout) | [`RotateOutDownLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutDownLeft) | [`RotateOutDownRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutdownright) | [`RotateOutDownUpLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupleft) |
+| [`RotateOut`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateout) | [`RotateOutDownLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutDownLeft) | [`RotateOutDownRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutdownright) | [`RotateOutUpLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupleft) |
 | [`RotateOutUpRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupright) |  |  |  |
