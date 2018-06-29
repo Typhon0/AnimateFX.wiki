@@ -1,4 +1,4 @@
-# [Animations](https://github.com/Typhon0/AnimateFX/wiki/Animation)
+# [Animations](https://github.com/Typhon0/AnimateFX/wiki/Animations)
 
 * [Attention seekers](https://github.com/Typhon0/AnimateFX/wiki/Attention-Seekers)
 * [Bouncing entrances](https://github.com/Typhon0/AnimateFX/wiki/Bouncing-entrances)
