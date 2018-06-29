@@ -1,7 +1,5 @@
-## Rotating entrances
-
-### RotateIn
-### RotateInDownLeft
-### RotateInDownRight
-### RotateInUpLeft
-### RotateInUpRight
+## RotateIn
+## RotateInDownLeft
+## RotateInDownRight
+## RotateInUpLeft
+## RotateInUpRight
