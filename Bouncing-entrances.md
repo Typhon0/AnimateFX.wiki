@@ -1,5 +1,3 @@
-# Bouncing entrances
-
 ## BounceIn
 ## BounceInDown
 ## BounceInLeft
