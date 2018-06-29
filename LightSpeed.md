@@ -1,4 +1,2 @@
-## LightSpeed
-
-### LightSpeedIn
-### LightSpeedOut
+## LightSpeedIn
+## LightSpeedOut
