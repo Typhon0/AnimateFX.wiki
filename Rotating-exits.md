@@ -1,7 +1,5 @@
-## Rotating exits
-
-### RotateOut
-### RotateOutDownLeft
-### RotateOutDownRight
-### RotateOutUpLeft
-### RotateOutUpRight
+## RotateOut
+## RotateOutDownLeft
+## RotateOutDownRight
+## RotateOutUpLeft
+## RotateOutUpRight
