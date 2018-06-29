@@ -1,7 +1,7 @@
-## Bouncing entrances
+# Bouncing entrances
 
-### BounceIn
-### BounceInDown
-### BounceInLeft
-### BounceInRight
-### BounceInUp
+## BounceIn
+## BounceInDown
+## BounceInLeft
+## BounceInRight
+## BounceInUp
