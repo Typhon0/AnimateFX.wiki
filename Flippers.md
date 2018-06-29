@@ -1,7 +1,5 @@
-## Flippers
-
-### Flip
-### FlipInX
-### FlipInY
-### FlipOutX
-### FlipOutY
+## Flip
+## FlipInX
+## FlipInY
+## FlipOutX
+## FlipOutY
