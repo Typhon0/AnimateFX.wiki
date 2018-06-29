@@ -52,3 +52,26 @@
 |-------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 | [`RotateOut`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateout) | [`RotateOutDownLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutDownLeft) | [`RotateOutDownRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutdownright) | [`RotateOutUpLeft`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupleft) |
 | [`RotateOutUpRight`](https://github.com/Typhon0/AnimateFX/wiki/Rotating-exits#rotateoutupright) |  |  |  |
+
+
+| Sliding entrances |  |  |  |
+|--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| [`SlideInUp`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-entrances#slideinup) | [`SlideInDown`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-entrances#slideindown) | [`SlideInLeft`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-entrances#slideinleft) | [`SlideInRight`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-entrances#slideinright) |
+
+| Sliding exits |  |  |  |
+|------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| [`SlideOutUp`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-exits#slideoutup) | [`SlideOutDown`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-exits#slideoutdown) | [`SlideOutLeft`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-exits#slideoutleft) | [`SlideOutRight`](https://github.com/Typhon0/AnimateFX/wiki/Sliding-exits#slideoutright) |
+
+| Zoom entrances |  |  |  |
+|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| [`ZoomIn`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances#zoomin) | [`ZoomInDown`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances#zoomindown) | [`ZoomInLeft`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances#zoominLeft) | [`ZoomInRight`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances#zoominright) |
+| [`ZoomInUp`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances#zoominup) |
+
+| Zoom exits |  |  |  |
+|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| [`ZoomOut`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits#zoomout) | [`ZoomOutDown`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits#zoomoutDown) | [`ZoomOutLeft`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits#zoomoutleft) | [`ZoomOutRight`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits#zoomoutright) |
+| [`ZoomOutUp`](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits#zoomoutup) |  |  |  |
+
+| Specials |  |  |  |
+|---------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------|
+| [`Hinge`](https://github.com/Typhon0/AnimateFX/wiki/Specials#hinge) | [`JackInTheBox`](https://github.com/Typhon0/AnimateFX/wiki/Specials#jackinthebox) | [`RollIn`](https://github.com/Typhon0/AnimateFX/wiki/Specials#rollin) | [`RollOut`](https://github.com/Typhon0/AnimateFX/wiki/Specials#rollout) |
