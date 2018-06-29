@@ -15,4 +15,4 @@
 * [Zoom exits](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits)
 * [Specials](https://github.com/Typhon0/AnimateFX/wiki/Specials)
 
-# [Animations](https://github.com/Typhon0/AnimateFX/wiki/Interpolators)
+# [Interpolators](https://github.com/Typhon0/AnimateFX/wiki/Interpolators)
