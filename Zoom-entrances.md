@@ -1,5 +1,3 @@
-# Zoom entrances
-
 ## ZoomIn
 ## ZoomInDown
 ## ZoomInLeft
