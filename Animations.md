@@ -1,5 +1,6 @@
-|       Bounce      | Flash              | Pulse           | RubberBand       |
-|:-----------------:|--------------------|-----------------|------------------|
+| ClassName         |                    |                 |                  |
+|                   |                    |                 |                  |
+| Bounce            | Flash              | Pulse           | RubberBand       |
 | Swing             | Tada               | Wobble          | Jello            |
 | BounceInDown      | BounceInLeft       | BounceInRight   | BounceInUp       |
 | BounceOutDown     | BounceOutLeft      | BounceOutRight  | BounceOutUp      |
