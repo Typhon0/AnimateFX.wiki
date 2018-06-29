@@ -1,6 +1,4 @@
-## Sliding entrances
-
-### SlideInDown
-### SlideInLeft
-### SlideInRight
-### SlideInUp
+## SlideInDown
+## SlideInLeft
+## SlideInRight
+## SlideInUp
