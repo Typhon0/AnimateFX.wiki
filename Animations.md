@@ -1,18 +1,17 @@
-| Class Name        |                    |                 |                  |                 |
-| ----------------- | ------------------ | ----------------| -----------------| ----------------|
-| Bounce            |  Flash             | Pulse           | RubberBand       | Shake           |
-| Swing             | Tada               | Wobble          | Jello            | BounceIn        |
-| BounceInDown      | BounceInLeft       | BounceInRight   | BounceInUp       | BounceOut       |
-| BounceOutDown     | BounceOutLeft      | BounceOutRight  | BounceOutUp      | FadeIn          |
-| FadeInDown        | FadeInDownBig      | FadeInLeft      | FadeInLeftBig    | FadeInRight     |
-| FadeInRightBig    | FadeInUp           | FadeInUpBig     | FadeOut          | FadeOutDown     |
-| FadeOutDownBig    | FadeOutLeft        | FadeOutLeftBig  | FadeOutRight     | FadeOutRightBig |
-| FadeOutUp         | FadeOutUpBig       | Flip            | FlipInX          | FlipInY         |
-| FlipOutX          | FlipOutY           | LightSpeedIn    | LightSpeedOut    | RotateIn        |
-| RotateInDownLeft  | RotateInDownRight  | RotateInUpLeft  | RotateInUpRight  | RotateOut       |
-| RotateOutDownLeft | RotateOutDownRight | RotateOutUpLeft | RotateOutUpRight | SlideInUp       |
-| SlideInDown       | SlideInLeft        | SlideInRight    | SlideOutUp       | SlideOutDown    |
-| SlideOutLeft      | SlideOutRight      | ZoomIn          | ZoomInDown       | ZoomInLeft      |
-| ZoomInRight       | ZoomInUp           | ZoomOut         | ZoomOutDown      | ZoomOutLeft     |
-| ZoomOutRight      | ZoomOutUp          | Hinge           | JackInTheBox     | RollIn          |
-|                   |                    |                 |                  |                 |
+|       Bounce      | Flash              | Pulse           | RubberBand       |
+|:-----------------:|--------------------|-----------------|------------------|
+| Swing             | Tada               | Wobble          | Jello            |
+| BounceInDown      | BounceInLeft       | BounceInRight   | BounceInUp       |
+| BounceOutDown     | BounceOutLeft      | BounceOutRight  | BounceOutUp      |
+| FadeInDown        | FadeInDownBig      | FadeInLeft      | FadeInLeftBig    |
+| FadeInRightBig    | FadeInUp           | FadeInUpBig     | FadeOut          |
+| FadeOutDownBig    | FadeOutLeft        | FadeOutLeftBig  | FadeOutRight     |
+| FadeOutUp         | FadeOutUpBig       | Flip            | FlipInX          |
+| FlipOutX          | FlipOutY           | LightSpeedIn    | LightSpeedOut    |
+| RotateInDownLeft  | RotateInDownRight  | RotateInUpLeft  | RotateInUpRight  |
+| RotateOutDownLeft | RotateOutDownRight | RotateOutUpLeft | RotateOutUpRight |
+| SlideInDown       | SlideInLeft        | SlideInRight    | SlideOutUp       |
+| SlideOutLeft      | SlideOutRight      | ZoomIn          | ZoomInDown       |
+| ZoomInRight       | ZoomInUp           | ZoomOut         | ZoomOutDown      |
+| ZoomOutRight      | ZoomOutUp          | Hinge           | JackInTheBox     |
+|                   |                    |                 |                  |
