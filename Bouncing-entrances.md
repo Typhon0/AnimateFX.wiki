@@ -23,7 +23,7 @@ Class : `BounceInLeft`
 Class : `BounceInRight`
 
 <details><summary>Demo</summary>
-<img src="https://github.com/Typhon0/AnimateFX/blob/assets/img/bouncing-entrances/attention-seekers/bounceinright.gif?raw=true" alt="bounceinright.gif"></img>
+<img src="https://github.com/Typhon0/AnimateFX/blob/assets/img/bouncing-entrances/bouncing-entrances/bounceinright.gif?raw=true" alt="bounceinright.gif"></img>
 </details>
 
 ## BounceInUp
