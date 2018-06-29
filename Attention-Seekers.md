@@ -1,5 +1,3 @@
-# Attention seekers
-
 ## Bounce
 ## Flash
 ## Pulse
