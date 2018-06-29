@@ -1,5 +1,3 @@
-# Specials
-
 ## Hinge
 ## JackInTheBox
 ## RollIn
