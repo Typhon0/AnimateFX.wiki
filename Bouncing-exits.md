@@ -1,7 +1,5 @@
-## Bouncing exits
-
-### BounceOut
-### BounceOutDown
-### BounceOutLeft
-### BounceOutRight
-### BounceOutUp
+## BounceOut
+## BounceOutDown
+## BounceOutLeft
+## BounceOutRight
+## BounceOutUp
