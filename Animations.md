@@ -75,3 +75,8 @@
 | Specials |  |  |  |
 |---------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------|
 | [`Hinge`](https://github.com/Typhon0/AnimateFX/wiki/Specials#hinge) | [`JackInTheBox`](https://github.com/Typhon0/AnimateFX/wiki/Specials#jackinthebox) | [`RollIn`](https://github.com/Typhon0/AnimateFX/wiki/Specials#rollin) | [`RollOut`](https://github.com/Typhon0/AnimateFX/wiki/Specials#rollout) |
+
+
+| Colors |
+|---------------------------------------------------------------------|
+| [`GlowText`](https://github.com/Typhon0/AnimateFX/wiki/Colors#text-glow) |
