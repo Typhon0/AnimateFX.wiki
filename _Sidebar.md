@@ -14,5 +14,6 @@
 * [Zoom entrances](https://github.com/Typhon0/AnimateFX/wiki/Zoom-entrances)
 * [Zoom exits](https://github.com/Typhon0/AnimateFX/wiki/Zoom-exits)
 * [Specials](https://github.com/Typhon0/AnimateFX/wiki/Specials)
+* [Colors](https://github.com/Typhon0/AnimateFX/wiki/Colors)
 
 # [Interpolators](https://github.com/Typhon0/AnimateFX/wiki/Interpolators)
