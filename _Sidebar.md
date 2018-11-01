@@ -17,3 +17,4 @@
 * [Colors](https://github.com/Typhon0/AnimateFX/wiki/Colors)
 
 # [Interpolators](https://github.com/Typhon0/AnimateFX/wiki/Interpolators)
+# [Utilities](https://github.com/Typhon0/AnimateFX/wiki/Utilities)
