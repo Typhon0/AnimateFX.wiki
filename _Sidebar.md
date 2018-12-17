@@ -19,3 +19,4 @@
 # [Interpolators](https://github.com/Typhon0/AnimateFX/wiki/Interpolators)
 # [Utilities](https://github.com/Typhon0/AnimateFX/wiki/Utilities)
 * [SequentialAnimationFX](https://github.com/Typhon0/AnimateFX/wiki/Utilities#sequentialanimationfx)
+* [ParallelAnimationFX](https://github.com/Typhon0/AnimateFX/wiki/Utilities#parallelanimationfx)
